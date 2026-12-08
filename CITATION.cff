@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this computational RNA therapeutics framework, please cite it using the metadata below."
+type: software
+title: "structural-bioinformatics-rna-therapeutics: Reproducible Computational Frameworks for RNA Structure, Interaction, and Antisense Oligonucleotide Analysis"
+version: 0.1.0
+date-released: "2026-12-07"
+license: MIT
+# TODO: Confirm and replace author-information placeholders before public release.
+authors:
+  - family-names: "<AUTHOR_FAMILY_NAME_REQUIRED>"
+    given-names: "<AUTHOR_GIVEN_NAME_REQUIRED>"
+keywords:
+  - rna-structure
+  - antisense-oligonucleotides
+  - viennarna
+  - intarna
+  - molecular-dynamics
+  - structural-bioinformatics
+references:
+  - type: article
+    title: "ViennaRNA Package 2.0"
+    authors:
+      - family-names: "Lorenz"
+        given-names: "Ronny"
+    journal: "Algorithms for Molecular Biology"
+    year: 2011
+    volume: 6
+    pages: "26"
+    doi: "10.1186/1748-7188-6-26"
+  - type: article
+    title: "IntaRNA 2.0: enhanced and customizable prediction of RNA-RNA interactions"
+    authors:
+      - family-names: "Mann"
+        given-names: "Martin"
+    journal: "Nucleic Acids Research"
+    year: 2017
+    volume: 45
+    issue: "W1"
+    pages: "W435-W439"
+    doi: "10.1093/nar/gkx279"

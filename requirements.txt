@@ -1,0 +1,13 @@
+# Core Python dependencies for sequence analysis, dot-bracket/accessibility parsing,
+# ASO candidate design, conservation metrics, provenance reporting, and offline tests.
+# Optional external CLI binaries (ViennaRNA, IntaRNA, BLAST+, MAFFT) and MD trajectory
+# packages (mdtraj, MDAnalysis) are documented in environment.yml and docs/tool_versions.md.
+biopython==1.84
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.1
+seaborn==0.13.2
+pydantic==2.9.2
+PyYAML==6.0.2
+pytest==8.3.2

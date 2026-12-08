@@ -1,0 +1,40 @@
+# Reference genomes, large MSAs, and MD trajectories (never commit large or private files)
+data/reference/*.fa
+data/reference/*.fasta
+data/reference/*.fna
+data/reference/*.pdb
+data/reference/*.cif
+*.xtc
+*.trr
+*.dcd
+*.nc
+*.netcdf
+*.tpr
+*.gro
+*.prmtop
+*.inpcrd
+*.ps
+
+# Pipeline outputs and rendered plots
+results/*
+!results/README.md
+figures/*.png
+figures/*.pdf
+
+# Python, testing, and docs build artefacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+site/
+build/
+dist/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db

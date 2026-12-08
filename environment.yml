@@ -1,0 +1,23 @@
+name: rna-therapeutics
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11.9
+  - biopython=1.84
+  - pandas=2.2.2
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - matplotlib=3.9.1
+  - seaborn=0.13.2
+  - pydantic=2.9.2
+  - pyyaml=6.0.2
+  - pytest=8.3.2
+  - ruff=0.6.4
+  # Optional external bioinformatics & structural dependencies:
+  - viennarna=2.6.4
+  - intarna=3.4.0
+  - blast=2.16.0
+  - mafft=7.526
+  - mdtraj=1.10.0
